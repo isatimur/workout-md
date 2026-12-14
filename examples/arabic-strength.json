@@ -1,0 +1,50 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/workout-md/main/schema/workout-md.schema.json",
+  "title": "خطة القوة الأسبوعية",
+  "kicker": "نادي النخيل · الكتلة الأولى",
+  "units": "kg",
+  "plateStep": 2.5,
+  "weeks": 4,
+  "maxes": { "سكوات": 120, "ضغط": 80 },
+  "progression": { "text": "أضف 2.5 كغ كل أسبوع إذا بقي الأداء نظيفا.", "weeklyAdd": 2.5 },
+  "labels": {
+    "session": "الحصة",
+    "week": "الأسبوع",
+    "plan": "الخطة",
+    "log": "سجل التدريب",
+    "chart": "مخطط التقدم",
+    "set": "المجموعة",
+    "reps": "عدّات",
+    "exercise": "التمرين",
+    "name": "الاسم",
+    "date": "التاريخ",
+    "progression": "التدرج",
+    "rest": "راحة",
+    "planned": "المخطط"
+  },
+  "days": [
+    {
+      "name": "الدفع",
+      "focus": "صدر وأكتاف",
+      "exercises": [
+        { "name": "ضغط البنش", "sets": 4, "reps": 6, "load": "75%", "max": "ضغط", "rest": 120 },
+        { "name": "ضغط الكتف", "sets": 3, "reps": 8, "load": 35, "rest": 90 },
+        { "name": "تمرين الجلوس", "sets": 3, "reps": 12, "rest": 60, "notes": "بوزن الجسم" },
+        { "name": "بلانك", "sets": 3, "time": 40, "rest": 30 }
+      ]
+    },
+    {
+      "name": "الأرجل",
+      "focus": "فخذ وأرداف",
+      "exercises": [
+        { "name": "سكوات خلفي", "sets": 4, "reps": 5, "load": "78%", "max": "سكوات", "rest": 180 },
+        { "name": "مشي اللانج", "sets": 3, "reps": 10, "load": 16, "rest": 90, "notes": "لكل ساق" },
+        { "name": "رفع الساق", "sets": 3, "reps": 15, "load": 40, "rest": 60 }
+      ]
+    }
+  ],
+  "footer": "استشر مختصا قبل بدء أي برنامج جديد.",
+  "theme": "lab",
+  "paper": "a5",
+  "lang": "ar"
+}

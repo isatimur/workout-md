@@ -1,0 +1,45 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/workout-md/main/schema/workout-md.schema.json",
+  "title": "Living Room Circuit",
+  "kicker": "No equipment · 35 minutes",
+  "weeks": 4,
+  "progression": { "text": "Add one rep to every set each week, or hold the plank five seconds longer." },
+  "days": [
+    {
+      "name": "Upper",
+      "focus": "Push and pull",
+      "exercises": [
+        { "name": "Push-up", "sets": 4, "reps": 12, "rest": 60, "notes": "Knees down if needed" },
+        { "name": "Pike push-up", "sets": 3, "reps": 8, "rest": 60 },
+        { "name": "Table row", "sets": 3, "reps": 10, "rest": 60, "notes": "Under a sturdy table" },
+        { "name": "Dip on chair", "sets": 3, "reps": 12, "rest": 45 },
+        { "name": "Plank", "sets": 3, "time": 40, "rest": 30 }
+      ]
+    },
+    {
+      "name": "Lower",
+      "focus": "Legs and core",
+      "exercises": [
+        { "name": "Bodyweight squat", "sets": 4, "reps": 20, "rest": 45 },
+        { "name": "Reverse lunge", "sets": 3, "reps": 10, "rest": 45, "notes": "Reps per leg" },
+        { "name": "Glute bridge", "sets": 3, "reps": 15, "rest": 45 },
+        { "name": "Wall sit", "sets": 3, "time": 45, "rest": 45 },
+        { "name": "Dead bug", "sets": 3, "reps": 12, "rest": 30 }
+      ]
+    },
+    {
+      "name": "Engine",
+      "focus": "Intervals",
+      "exercises": [
+        { "name": "Jumping jacks", "sets": 5, "time": 40, "rest": 20 },
+        { "name": "Mountain climbers", "sets": 5, "time": 30, "rest": 30 },
+        { "name": "Skater hops", "sets": 4, "time": 30, "rest": 30 },
+        { "name": "Burpee", "sets": 4, "reps": 8, "rest": 45 }
+      ]
+    }
+  ],
+  "footer": "Stop if something hurts. Check with a professional first.",
+  "theme": "chalk",
+  "paper": "a5",
+  "lang": "en"
+}

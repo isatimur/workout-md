@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/workout-md/main/schema/workout-md.schema.json",
+  "title": "Five by Five",
+  "kicker": "Eastgate Strength Club",
+  "units": "lb",
+  "plateStep": 5,
+  "weeks": 8,
+  "maxes": { "squat": 315, "bench": 225, "row": 185, "press": 135 },
+  "progression": { "text": "Add 5 lb a week to the main lifts. Alternate day A and day B.", "weeklyAdd": 5 },
+  "days": [
+    {
+      "name": "Day A",
+      "focus": "Squat, bench, row",
+      "exercises": [
+        { "name": "Squat", "sets": 5, "reps": 5, "load": "75%", "max": "squat", "rest": 180 },
+        { "name": "Bench press", "sets": 5, "reps": 5, "load": "75%", "max": "bench", "rest": 150 },
+        { "name": "Barbell row", "sets": 5, "reps": 5, "load": "80%", "max": "row", "rest": 150 },
+        { "name": "Plank", "sets": 3, "time": 45, "rest": 60 }
+      ]
+    },
+    {
+      "name": "Day B",
+      "focus": "Squat, press, pull",
+      "exercises": [
+        { "name": "Squat", "sets": 5, "reps": 5, "load": "72.5%", "max": "squat", "rest": 180, "notes": "Slightly lighter than day A" },
+        { "name": "Overhead press", "sets": 5, "reps": 5, "load": "75%", "max": "press", "rest": 150 },
+        { "name": "Deadlift", "sets": 1, "reps": 5, "load": 275, "rest": 180 },
+        { "name": "Chin-up", "sets": 3, "reps": "AMRAP", "rest": 120 }
+      ]
+    }
+  ],
+  "footer": "Warm up first. Check new training with a professional.",
+  "theme": "varsity",
+  "paper": "letter",
+  "lang": "en"
+}

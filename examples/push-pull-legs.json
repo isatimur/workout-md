@@ -1,0 +1,49 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/workout-md/main/schema/workout-md.schema.json",
+  "title": "Push Pull Legs",
+  "kicker": "Block one · Harbour Street Barbell",
+  "units": "kg",
+  "plateStep": 2.5,
+  "weeks": 6,
+  "maxes": { "squat": 140, "bench": 100, "deadlift": 170, "press": 62.5 },
+  "progression": { "text": "Add 2.5 kg to every lift each week. Stop a set one rep before form slips.", "weeklyAdd": 2.5 },
+  "days": [
+    {
+      "name": "Push",
+      "focus": "Chest, shoulders, triceps",
+      "exercises": [
+        { "name": "Bench press", "sets": 4, "reps": 5, "load": "80%", "max": "bench", "rest": 150, "notes": "Pause on the chest" },
+        { "name": "Overhead press", "sets": 3, "reps": 8, "load": "75%", "max": "press", "rest": 120 },
+        { "name": "Incline dumbbell press", "sets": 3, "reps": "10-12", "load": 24, "rest": 90, "notes": "Load per dumbbell" },
+        { "name": "Cable fly", "sets": 3, "reps": 15, "load": 12.5, "rest": 60 },
+        { "name": "Triceps pushdown", "sets": 3, "reps": 12, "load": 30, "rest": 60 }
+      ]
+    },
+    {
+      "name": "Pull",
+      "focus": "Back, biceps",
+      "exercises": [
+        { "name": "Deadlift", "sets": 3, "reps": 5, "load": "75%", "max": "deadlift", "rest": 180 },
+        { "name": "Pull-up", "sets": 4, "reps": "6-8", "rest": 120, "notes": "Bodyweight, add load if easy" },
+        { "name": "Barbell row", "sets": 4, "reps": 8, "load": 70, "rest": 120 },
+        { "name": "Face pull", "sets": 3, "reps": 15, "load": 20, "rest": 60 },
+        { "name": "Hammer curl", "sets": 3, "reps": 12, "load": 14, "rest": 60 }
+      ]
+    },
+    {
+      "name": "Legs",
+      "focus": "Quads, hamstrings, calves",
+      "exercises": [
+        { "name": "Back squat", "sets": 4, "reps": 6, "load": "78%", "max": "squat", "rest": 180 },
+        { "name": "Romanian deadlift", "sets": 3, "reps": 8, "load": 100, "rest": 120 },
+        { "name": "Walking lunge", "sets": 3, "reps": 12, "load": 20, "rest": 90, "notes": "Reps per leg" },
+        { "name": "Leg curl", "sets": 3, "reps": 12, "load": 40, "rest": 60 },
+        { "name": "Standing calf raise", "sets": 4, "reps": 15, "load": 60, "rest": 45 }
+      ]
+    }
+  ],
+  "footer": "Check new training with a qualified coach or doctor.",
+  "theme": "iron",
+  "paper": "a5",
+  "lang": "en"
+}

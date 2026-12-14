@@ -1,0 +1,165 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Workout · Give your agent your training plan, get workout cards and a log to print</title>
+<meta name="description" content="Give your agent your training plan, get workout cards and a log to print. An open-source agent skill and zero-dependency Node CLI.">
+<link rel="canonical" href="https://isatimur.github.io/workout-md/">
+<meta name="theme-color" content="#0b0b0b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Workout">
+<meta property="og:description" content="Give your agent your training plan, get workout cards and a log to print.">
+<meta property="og:url" content="https://isatimur.github.io/workout-md/">
+<meta property="og:image" content="https://isatimur.github.io/workout-md/og.png">
+<meta property="og:image:width" content="1280">
+<meta property="og:image:height" content="640">
+<meta property="og:image:alt" content="Workout: a black session card and a white training log on a gym bench.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="icon" href="favicon-32.png" type="image/png" sizes="32x32">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,400;0,500;0,600;0,700;1,500;1,700;1,800;1,900&amp;family=Barlow:wght@400;500&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="top">
+  <div class="wrap top-row">
+    <a class="wordmark" href="./" aria-label="Workout home">Workout</a>
+    <nav aria-label="Sections">
+      <ul class="nav">
+        <li><a href="#install">Get started</a></li>
+        <li><a href="#examples">Examples</a></li>
+        <li><a href="https://github.com/isatimur/workout-md">Source</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero">
+    <div class="plate" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <h1>Workout</h1>
+        <p class="sub">Open-source agent skill<br>Zero-dependency CLI</p>
+        <span class="slash" aria-hidden="true"></span>
+        <p class="tag">Train with intent.</p>
+        <p class="lede">Give your agent your training plan. Get workout cards and a log to print.</p>
+        <div class="cta">
+          <a class="btn btn-lime" href="#install"><span>Get started</span></a>
+          <a class="btn btn-line" href="https://github.com/isatimur/workout-md"><span>View the source</span></a>
+        </div>
+      </div>
+      <div class="scene">
+        <div class="bench" aria-hidden="true"></div>
+        <a class="sheet sheet-log" href="examples/push-pull-legs-iron.html"><img src="shots/iron-log.jpg" width="1120" height="1590" alt="A white training log with boxes for the reps and the load of every set, under a black header with a lime stripe"></a>
+        <a class="sheet sheet-card" href="examples/push-pull-legs-iron.html"><img src="shots/iron-card.jpg" width="1120" height="1590" alt="A black session card: SESSION 01 in slanted lime capitals, a PUSH label, and five exercises with sets and loads"></a>
+        <div class="towel" aria-hidden="true"></div>
+        <div class="dust" aria-hidden="true"></div>
+      </div>
+    </div>
+    <div class="wrap">
+      <ul class="strip">
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6l6 6-6 6M12 19h9"/></svg>Agent skill</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l9 5v10l-9 5-9-5V7zM3 7l9 5 9-5M12 12v10"/></svg>Zero-dependency CLI</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"/></svg>Open source, MIT</li>
+        <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Five print themes</li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="light" id="pages" aria-labelledby="pages-title">
+    <div class="wrap">
+      <p class="over">One plan in. Four sheets out.</p>
+      <h2 id="pages-title">Everything you take to the gym</h2>
+      <div class="four">
+        <figure><img src="shots/iron-plan.jpg" width="1120" height="1590" loading="lazy" alt="The weekly plan sheet: three training days, each with exercises, sets, reps, loads and rest"><figcaption><b>Weekly plan</b> Every day on one page.</figcaption></figure>
+        <figure><img src="shots/iron-card.jpg" width="1120" height="1590" loading="lazy" alt="A session card for the push day"><figcaption><b>Session card</b> One card for each day.</figcaption></figure>
+        <figure><img src="shots/iron-log.jpg" width="1120" height="1590" loading="lazy" alt="A training log sheet with a box for the reps and the load of each set"><figcaption><b>Log sheet</b> Boxes for the reps and the load you lift.</figcaption></figure>
+        <figure><img src="shots/iron-chart.jpg" width="1120" height="1590" loading="lazy" alt="A progress chart grid: six small charts with the planned load for each week as dots"><figcaption><b>Progress chart</b> The plan as dots. Pencil in what you lift.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="how" aria-labelledby="how-title">
+    <div class="wrap two-col">
+      <div>
+        <p class="over">How it works</p>
+        <h2 id="how-title">Say the plan. Print the pages.</h2>
+        <blockquote class="ask">&ldquo;Six weeks, push pull legs. Bench 100, squat 140. Bench at 80 percent, add 2.5 kilos a week. I own 2.5 kilo plates.&rdquo;</blockquote>
+      </div>
+      <ol class="steps">
+        <li><b>Tell your agent.</b> Days, exercises, sets, reps, loads, your maxes and your plate step.</li>
+        <li><b>It checks the sums.</b> It writes <code>plan.json</code>. The engine turns each percentage into a load, rounds it to your plates and adds the weekly step.</li>
+        <li><b>You print.</b> One HTML file with every page. Open it, print it, or save a PDF.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="light" id="themes" aria-labelledby="themes-title">
+    <div class="wrap">
+      <p class="over">Five themes</p>
+      <h2 id="themes-title">Pick the look of your sessions</h2>
+      <p class="section-lede">Every image is real output from the engine. Open one to see all eight pages.</p>
+      <div class="themes">
+        <figure><a href="examples/push-pull-legs-iron.html"><img src="shots/iron-card.jpg" width="1120" height="1590" loading="lazy" alt="Iron theme: black card, slanted lime capitals"></a><figcaption><b>Iron</b> Gym floor. Black cards, lime highlight.</figcaption></figure>
+        <figure><a href="examples/push-pull-legs-chalk.html"><img src="shots/chalk-card.jpg" width="1120" height="1590" loading="lazy" alt="Chalkboard theme: marker headline in chalk yellow on a green board with a wooden frame"></a><figcaption><b>Chalkboard</b> Marker headlines, wooden frame.</figcaption></figure>
+        <figure><a href="examples/push-pull-legs-lab.html"><img src="shots/lab-card.jpg" width="1120" height="1590" loading="lazy" alt="Lab theme: graph paper, monospace labels, cobalt ink"></a><figcaption><b>Lab notebook</b> Graph paper, cobalt ink.</figcaption></figure>
+        <figure><a href="examples/push-pull-legs-varsity.html"><img src="shots/varsity-card.jpg" width="1120" height="1590" loading="lazy" alt="Varsity theme: navy card with a gold double border and slab capitals"></a><figcaption><b>Varsity</b> Navy and gold team sheet.</figcaption></figure>
+        <figure><a href="examples/push-pull-legs-studio.html"><img src="shots/studio-card.jpg" width="1120" height="1590" loading="lazy" alt="Studio theme: hot pink card with wide black capitals and white exercise tiles"></a><figcaption><b>Studio</b> Class poster. Hot pink, wide type.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="install" aria-labelledby="install-title">
+    <div class="wrap">
+      <p class="over">Get started</p>
+      <h2 id="install-title">Install</h2>
+      <div class="install">
+        <div>
+          <h3>Claude Code plugin</h3>
+          <pre><code>/plugin marketplace add isatimur/workout-md
+/plugin install workout-md@workout-md</code></pre>
+        </div>
+        <div>
+          <h3>Any agent, via skills.sh</h3>
+          <pre><code>npx skills add isatimur/workout-md</code></pre>
+        </div>
+        <div>
+          <h3>Command line</h3>
+          <pre><code>npx github:isatimur/workout-md render plan.json --out plan.html</code></pre>
+        </div>
+      </div>
+      <p class="note">Node 20 or newer. Nothing else to install. Not medical advice: check any new training with a qualified professional.</p>
+    </div>
+  </section>
+
+  <section class="light" id="examples" aria-labelledby="examples-title">
+    <div class="wrap">
+      <p class="over">Examples</p>
+      <h2 id="examples-title">Five plans, invented for the demo</h2>
+      <div class="examples">
+        <figure><a href="examples/push-pull-legs-iron.html"><img src="shots/ex-push-pull-legs.jpg" width="1120" height="1590" loading="lazy" alt="Push Pull Legs, session 1, in the iron theme"></a><figcaption><b>Push Pull Legs</b> Three days, six weeks, kg.</figcaption></figure>
+        <figure><a href="examples/strength-five-by-five-varsity.html"><img src="shots/ex-strength-five-by-five.jpg" width="1632" height="2112" loading="lazy" alt="Five by Five, day A, on US Letter in the varsity theme"></a><figcaption><b>Five by Five</b> Two days, eight weeks, lb, US Letter.</figcaption></figure>
+        <figure><a href="examples/home-bodyweight-chalk.html"><img src="shots/ex-home-bodyweight.jpg" width="1120" height="1590" loading="lazy" alt="Living Room Circuit, upper day, in the chalkboard theme"></a><figcaption><b>Living Room Circuit</b> No equipment. Reps and timed sets.</figcaption></figure>
+        <figure><a href="examples/garage-conditioning-studio.html"><img src="shots/ex-garage-conditioning.jpg" width="1588" height="2248" loading="lazy" alt="Garage Conditioning, swing day, on A4 in the studio theme"></a><figcaption><b>Garage Conditioning</b> Kettlebells, percentage steps, A4.</figcaption></figure>
+        <figure><a href="examples/arabic-strength-lab.html"><img src="shots/ex-arabic-strength.jpg" width="1120" height="1590" loading="lazy" alt="An Arabic strength plan, read right to left, in the lab theme"></a><figcaption><b>Arabic plan</b> Right to left, labels in Arabic.</figcaption></figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-row">
+    <p class="wordmark">Workout</p>
+    <p>Open source under the MIT licence. <a href="https://github.com/isatimur/workout-md">Source on GitHub</a>.</p>
+    <p>More agent skills: <a href="https://github.com/isatimur/presentation-md">presentation-md</a>, <a href="https://github.com/isatimur/menu-md">menu-md</a>, <a href="https://github.com/isatimur/invoice-md">invoice-md</a>, <a href="https://github.com/isatimur/certificate-md">certificate-md</a>.</p>
+  </div>
+</footer>
+</body>
+</html>

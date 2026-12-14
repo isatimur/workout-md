@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="ar" dir="rtl" data-fit="pending">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>خطة القوة الأسبوعية</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;800&amp;family=DM+Sans:wght@400;500;700&amp;display=swap">
+<style>
+@page{size:148mm 210mm;margin:0}
+
+*{box-sizing:border-box;margin:0;padding:0}
+html{-webkit-print-color-adjust:exact;print-color-adjust:exact;-webkit-text-size-adjust:100%}
+body{background:#d9d9d4;min-height:100vh;display:flex;flex-wrap:wrap;gap:36px;justify-content:center;align-items:flex-start;padding:36px 16px}
+.page{--bg:#fff;--ink:#111;--acc:#c00;--acc-ink:#fff;--acc-text:var(--acc);--mute:#666;--rule:#111;--hair:rgba(0,0,0,.25);--hf:Georgia,serif;--bf:system-ui,sans-serif;
+  position:relative;flex:none;width:var(--w);height:var(--h);overflow:hidden;display:flex;flex-direction:column;background:var(--bg);color:var(--ink);font-family:var(--bf);
+  font-size:calc(var(--k) * var(--scale, 1) * 9.5pt);line-height:1.25;padding:calc(var(--k)*9mm);box-shadow:0 1px 2px rgba(0,0,0,.1),0 14px 36px rgba(0,0,0,.18);overflow-wrap:anywhere}
+.page.k-plan,.page.k-log,.page.k-chart{--bg:var(--sheet,#fff);--ink:var(--sheet-ink,#111);--rule:var(--sheet-rule,#111);--mute:var(--sheet-mute,#666);--hair:var(--sheet-hair,rgba(0,0,0,.22));--acc-text:var(--sheet-acc-text,var(--acc))}
+.p-head{flex:none;position:relative}
+.p-kicker{font-family:var(--lf,var(--bf));font-size:.78em;letter-spacing:.14em;text-transform:uppercase;color:var(--mute);font-weight:600}
+.p-title{font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);text-transform:var(--ht,none);font-size:2.5em;line-height:1;letter-spacing:var(--hls,0);margin-top:.15em}
+.k-card .p-title{font-size:3.7em;line-height:.92}
+.p-meta{font-size:.84em;margin-top:.55em;color:var(--mute)}
+.p-tag{display:inline-block;margin-top:.7em;background:var(--acc);color:var(--acc-ink);font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);text-transform:var(--ht,none);font-size:1.45em;line-height:1;padding:.32em .7em .26em}
+.p-body{flex:1 1 auto;min-height:0;overflow:hidden;margin-top:calc(var(--k)*4.5mm)}
+.p-foot{flex:none;display:flex;justify-content:space-between;gap:1em;margin-top:calc(var(--k)*3mm);padding-top:calc(var(--k)*2mm);border-top:.3mm solid var(--rule);font-size:.74em;color:var(--mute)}
+.days{display:grid;grid-template-columns:repeat(var(--cols,1),minmax(0,1fr));gap:calc(var(--k)*4.2mm) calc(var(--k)*6mm)}
+.day-h{display:flex;align-items:baseline;gap:.5em;font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);text-transform:var(--ht,none);font-size:1.18em;line-height:1.1;border-bottom:.45mm solid var(--rule);padding-bottom:.22em;margin-bottom:.15em}
+.day-h b{color:var(--acc-text);font-weight:inherit}
+.day-h i{font:normal 600 .62em var(--bf);text-transform:uppercase;letter-spacing:.1em;color:var(--mute);margin-inline-start:auto;text-align:end}
+table.ex{width:100%;border-collapse:collapse;font-size:.88em}
+table.ex td{padding:.3em .3em;border-bottom:.2mm solid var(--hair);vertical-align:top}
+.ex td.nm{width:100%}
+.ex .nm small{display:block;color:var(--mute);font-size:.8em;line-height:1.2}
+.ex .sc,.ex .ld,.ex .rs{white-space:nowrap;text-align:end}
+.ex .sc,.ex .ld{font-weight:700}
+.ex .rs{color:var(--mute);font-size:.9em}
+.prog{margin-top:calc(var(--k)*4.5mm);font-size:.88em;line-height:1.4}
+.prog b{font-family:var(--hf);text-transform:uppercase;letter-spacing:.08em;margin-inline-end:.5em;color:var(--acc-text)}
+.lifts{list-style:none;height:100%;display:flex;flex-direction:column}
+.lifts li{flex:1 1 auto;max-height:calc(var(--k)*25mm);display:grid;grid-template-columns:1.7em minmax(0,1fr) auto;gap:0 .7em;align-items:center;padding:.62em 0;border-bottom:.25mm solid var(--hair)}
+.lifts .n{font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);font-size:1.7em;line-height:1;color:var(--acc-text)}
+.lifts .nm{font-weight:700;font-size:1.2em;line-height:1.1;text-transform:var(--nt,none)}
+.lifts .nm small{display:block;font-weight:400;text-transform:none;color:var(--mute);font-size:.72em;margin-top:.25em;line-height:1.25}
+.lifts .sc{text-align:end;font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);font-size:1.4em;line-height:1.05;white-space:nowrap}
+.lifts .sc span{display:block;font:600 .62em var(--bf);font-style:normal;color:var(--mute);margin-top:.2em;letter-spacing:.04em}
+.fields{display:flex;gap:1.4em;margin-bottom:.9em;font-size:.86em}
+.fields span{flex:1;border-bottom:.3mm solid var(--rule);padding-bottom:1em;color:var(--mute)}
+table.log{width:100%;border-collapse:collapse;table-layout:fixed;font-size:.82em}
+.log th,.log td{border:.25mm solid var(--rule)}
+.log thead th{font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);text-transform:uppercase;font-size:.95em;padding:.4em .2em;background:var(--lh-bg,var(--ink));color:var(--lh-ink,var(--bg));letter-spacing:.04em}
+.log th.lx{width:31%;text-align:start;padding:.35em .45em;font-weight:700;vertical-align:middle}
+.log thead th.lx{text-align:start}
+.log th.lx small{display:block;font-weight:400;color:var(--mute);font-size:.8em;margin-top:.15em}
+.log td.sb{height:calc(var(--k)*var(--rowh,12)*1mm);padding:0}
+.sb i{display:block;height:50%;font:normal .62em/1 var(--bf);color:var(--mute);padding:.2em .3em;text-align:start}
+.sb i+i{border-top:.2mm dashed var(--hair)}
+.sb.off{background:repeating-linear-gradient(135deg,transparent 0 .9mm,var(--hair) .9mm 1.1mm)}
+.sb.off i{visibility:hidden}
+.charts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:calc(var(--k)*4.5mm) calc(var(--k)*5mm)}
+.pc{margin:0}
+.pc figcaption{display:flex;justify-content:space-between;align-items:baseline;gap:.6em;font-family:var(--hf);font-weight:var(--hw,700);font-style:var(--hs,normal);text-transform:var(--ht,none);font-size:.98em;line-height:1.1;margin-bottom:.3em}
+.pc figcaption span{font:600 .7em var(--bf);font-style:normal;color:var(--mute);letter-spacing:.08em;text-transform:uppercase;white-space:nowrap}
+.pc svg{display:block;width:100%;height:auto}
+.pc .g{stroke:var(--hair);stroke-width:.4}
+.pc .ax{stroke:var(--rule);stroke-width:.8}
+.pc text{font:6.4px var(--bf);fill:var(--mute)}
+.pc .pl{fill:none;stroke:var(--ink);stroke-width:.9;stroke-dasharray:2.2 1.6}
+.pc .dt{fill:var(--bg);stroke:var(--ink);stroke-width:.9}
+.preview{display:flex;flex-direction:column;align-items:center;gap:12px}
+.preview-pages{display:flex;gap:22px;flex-wrap:wrap;justify-content:center}
+.preview figcaption{font:500 14px/1.3 system-ui,-apple-system,"Segoe UI",sans-serif;color:#26282c}
+.preview figcaption span{color:#5f6368;font-weight:400}
+@media print{
+  html,body{width:auto;height:auto}
+  body{background:none;padding:0;display:block;min-height:0}
+  .page{box-shadow:none;height:calc(var(--h) - .4mm);break-after:page;page-break-after:always}
+  article.page:last-of-type{break-after:auto;page-break-after:auto}
+}
+
+.theme-studio{--bg:#ff2e88;--ink:#111111;--acc:#111111;--acc-ink:#ff2e88;--acc-text:#111111;--mute:rgba(17,17,17,.72);--rule:#111111;--hair:rgba(17,17,17,.35);
+  --hf:"Unbounded","Arial Black","Helvetica Neue",Arial,sans-serif,"Noto Sans Arabic";--bf:"DM Sans",system-ui,"Helvetica Neue",Arial,"Noto Sans Arabic","Noto Sans JP",sans-serif;
+  --hw:800;--hs:normal;--ht:uppercase;--hls:-.02em;--sheet:#ffffff;--sheet-ink:#111111;--sheet-rule:#111111;--sheet-mute:#5b5b5b;--sheet-hair:#d6d6d6;--sheet-acc-text:#d4006b}
+.theme-studio .p-title{font-size:1.85em;line-height:1.08}
+.theme-studio.k-card .p-title{font-size:2.9em;line-height:1;margin-top:.3em}
+.theme-studio .p-kicker{color:#111111;font-weight:700;letter-spacing:.2em;font-size:.7em}
+.theme-studio .p-tag{background:#111111;color:#ff2e88;border-radius:999px;font-size:.95em;padding:.7em 1.4em .65em;font-weight:600;margin-top:1.2em}
+.theme-studio .p-meta{color:#111111;font-weight:700}
+.theme-studio.k-plan .p-head,.theme-studio.k-log .p-head,.theme-studio.k-chart .p-head{border-bottom:calc(var(--k)*2.4mm) solid #ff2e88;padding-bottom:calc(var(--k)*4mm)}
+.theme-studio.k-plan .p-kicker,.theme-studio.k-log .p-kicker,.theme-studio.k-chart .p-kicker{color:#d4006b}
+.theme-studio .day-h{font-size:.98em;border-bottom:0;background:#111111;color:#fff;padding:.5em .8em;border-radius:.5em .5em 0 0}
+.theme-studio .day-h b{color:#ff2e88}
+.theme-studio .day-h i{color:#cfcfcf}
+.theme-studio table.ex td{padding:.42em .5em;border-bottom:.2mm solid #e2e2e2}
+.theme-studio .lifts li{border-bottom:0;background:#fff;border-radius:.9em;padding:.7em .9em;margin-bottom:.45em}
+.theme-studio .lifts{display:flex;flex-direction:column}
+.theme-studio .lifts .n{background:#111111;color:#ff2e88;width:1.5em;height:1.5em;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:1.25em}
+.theme-studio .lifts .nm{font-weight:700;text-transform:none;font-size:1.12em}
+.theme-studio .lifts .sc{font-size:1.2em}
+.theme-studio .lifts .sc span{color:#d4006b}
+.theme-studio .log thead th{background:#111111;color:#fff;font-weight:600;font-size:.8em}
+.theme-studio .log td.sb{border-radius:0}
+.theme-studio .p-foot{font-weight:700;font-size:.7em;letter-spacing:.06em;text-transform:uppercase}
+.theme-studio .prog b{font-weight:800;font-size:.8em}
+.theme-studio .pc .dt{fill:#ff2e88}
+.theme-studio .pc .pl{stroke-dasharray:none;stroke-width:1.2}
+
+</style>
+</head>
+<body>
+<article class="page k-plan theme-studio" style="--w:148mm;--h:210mm;--k:1.0000">
+<header class="p-head"><p class="p-kicker" dir="auto">نادي النخيل · الكتلة الأولى</p><h1 class="p-title" dir="auto">خطة القوة الأسبوعية</h1><p class="p-meta" dir="auto">2 days · 4 weeks · الأسبوع 1 · kg · 2.5 kg plates</p></header>
+<div class="p-body"><div class="days" style="--cols:1"><section class="day"><h2 class="day-h" dir="auto"><b>01</b><span>الدفع</span><i>صدر وأكتاف</i></h2><table class="ex"><tbody><tr><td class="nm" dir="auto">ضغط البنش</td><td class="sc"><bdi dir="ltr">4 × 6</bdi></td><td class="ld"><bdi dir="ltr">60 kg</bdi></td><td class="rs"><bdi dir="ltr">2 min</bdi></td></tr><tr><td class="nm" dir="auto">ضغط الكتف</td><td class="sc"><bdi dir="ltr">3 × 8</bdi></td><td class="ld"><bdi dir="ltr">35 kg</bdi></td><td class="rs"><bdi dir="ltr">90 s</bdi></td></tr><tr><td class="nm" dir="auto">تمرين الجلوس<small dir="auto">بوزن الجسم</small></td><td class="sc"><bdi dir="ltr">3 × 12</bdi></td><td class="ld"></td><td class="rs"><bdi dir="ltr">1 min</bdi></td></tr><tr><td class="nm" dir="auto">بلانك</td><td class="sc"><bdi dir="ltr">3 × 40 s</bdi></td><td class="ld"></td><td class="rs"><bdi dir="ltr">30 s</bdi></td></tr></tbody></table></section><section class="day"><h2 class="day-h" dir="auto"><b>02</b><span>الأرجل</span><i>فخذ وأرداف</i></h2><table class="ex"><tbody><tr><td class="nm" dir="auto">سكوات خلفي</td><td class="sc"><bdi dir="ltr">4 × 5</bdi></td><td class="ld"><bdi dir="ltr">92.5 kg</bdi></td><td class="rs"><bdi dir="ltr">3 min</bdi></td></tr><tr><td class="nm" dir="auto">مشي اللانج<small dir="auto">لكل ساق</small></td><td class="sc"><bdi dir="ltr">3 × 10</bdi></td><td class="ld"><bdi dir="ltr">15 kg</bdi></td><td class="rs"><bdi dir="ltr">90 s</bdi></td></tr><tr><td class="nm" dir="auto">رفع الساق</td><td class="sc"><bdi dir="ltr">3 × 15</bdi></td><td class="ld"><bdi dir="ltr">40 kg</bdi></td><td class="rs"><bdi dir="ltr">1 min</bdi></td></tr></tbody></table></section></div><p class="prog" dir="auto"><b>التدرج</b>أضف 2.5 كغ كل أسبوع إذا بقي الأداء نظيفا.</p></div>
+<footer class="p-foot"><span dir="auto">استشر مختصا قبل بدء أي برنامج جديد.</span><span dir="auto">الخطة</span></footer>
+</article>
+<article class="page k-card theme-studio" style="--w:148mm;--h:210mm;--k:1.0000">
+<header class="p-head"><p class="p-kicker" dir="auto">خطة القوة الأسبوعية</p><h1 class="p-title" dir="auto">الحصة 01</h1><p class="p-tag" dir="auto">الدفع</p><p class="p-meta" dir="auto">الأسبوع 1 / 4 · صدر وأكتاف</p></header>
+<div class="p-body"><ol class="lifts"><li><span class="n">1</span><div class="nm" dir="auto">ضغط البنش<small dir="auto">راحة <bdi dir="ltr">2 min</bdi></small></div><div class="sc"><bdi dir="ltr">4 × 6</bdi><span><bdi dir="ltr">60 kg</bdi> · <bdi dir="auto">75% ضغط</bdi></span></div></li><li><span class="n">2</span><div class="nm" dir="auto">ضغط الكتف<small dir="auto">راحة <bdi dir="ltr">90 s</bdi></small></div><div class="sc"><bdi dir="ltr">3 × 8</bdi><span><bdi dir="ltr">35 kg</bdi></span></div></li><li><span class="n">3</span><div class="nm" dir="auto">تمرين الجلوس<small dir="auto">بوزن الجسم · راحة <bdi dir="ltr">1 min</bdi></small></div><div class="sc"><bdi dir="ltr">3 × 12</bdi></div></li><li><span class="n">4</span><div class="nm" dir="auto">بلانك<small dir="auto">راحة <bdi dir="ltr">30 s</bdi></small></div><div class="sc"><bdi dir="ltr">3 × 40 s</bdi></div></li></ol></div>
+<footer class="p-foot"><span dir="auto">أضف 2.5 كغ كل أسبوع إذا بقي الأداء نظيفا.</span><span dir="auto">الحصة 01</span></footer>
+</article>
+<article class="page k-card theme-studio" style="--w:148mm;--h:210mm;--k:1.0000">
+<header class="p-head"><p class="p-kicker" dir="auto">خطة القوة الأسبوعية</p><h1 class="p-title" dir="auto">الحصة 02</h1><p class="p-tag" dir="auto">الأرجل</p><p class="p-meta" dir="auto">الأسبوع 1 / 4 · فخذ وأرداف</p></header>
+<div class="p-body"><ol class="lifts"><li><span class="n">1</span><div class="nm" dir="auto">سكوات خلفي<small dir="auto">راحة <bdi dir="ltr">3 min</bdi></small></div><div class="sc"><bdi dir="ltr">4 × 5</bdi><span><bdi dir="ltr">92.5 kg</bdi> · <bdi dir="auto">78% سكوات</bdi></span></div></li><li><span class="n">2</span><div class="nm" dir="auto">مشي اللانج<small dir="auto">لكل ساق · راحة <bdi dir="ltr">90 s</bdi></small></div><div class="sc"><bdi dir="ltr">3 × 10</bdi><span><bdi dir="ltr">15 kg</bdi></span></div></li><li><span class="n">3</span><div class="nm" dir="auto">رفع الساق<small dir="auto">راحة <bdi dir="ltr">1 min</bdi></small></div><div class="sc"><bdi dir="ltr">3 × 15</bdi><span><bdi dir="ltr">40 kg</bdi></span></div></li></ol></div>
+<footer class="p-foot"><span dir="auto">أضف 2.5 كغ كل أسبوع إذا بقي الأداء نظيفا.</span><span dir="auto">الحصة 02</span></footer>
+</article>
+<article class="page k-log theme-studio" style="--w:148mm;--h:210mm;--k:1.0000">
+<header class="p-head"><p class="p-kicker" dir="auto">خطة القوة الأسبوعية</p><h1 class="p-title" dir="auto">سجل التدريب</h1><p class="p-meta" dir="auto">الحصة 01 · الدفع</p></header>
+<div class="p-body"><div class="fields"><span>الاسم</span><span>التاريخ</span><span>الأسبوع</span></div><table class="log" style="--rowh:18"><thead><tr><th scope="col" class="lx">التمرين · المجموعة</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr><th scope="row" class="lx" dir="auto">ضغط البنش<small><bdi dir="ltr">4 × 6 @ 60 kg</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td></tr><tr><th scope="row" class="lx" dir="auto">ضغط الكتف<small><bdi dir="ltr">3 × 8 @ 35 kg</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb off"><i></i><i></i></td></tr><tr><th scope="row" class="lx" dir="auto">تمرين الجلوس<small><bdi dir="ltr">3 × 12</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb off"><i></i><i></i></td></tr><tr><th scope="row" class="lx" dir="auto">بلانك<small><bdi dir="ltr">3 × 40 s</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb off"><i></i><i></i></td></tr></tbody></table></div>
+<footer class="p-foot"><span dir="auto">استشر مختصا قبل بدء أي برنامج جديد.</span><span dir="auto">الحصة 01</span></footer>
+</article>
+<article class="page k-log theme-studio" style="--w:148mm;--h:210mm;--k:1.0000">
+<header class="p-head"><p class="p-kicker" dir="auto">خطة القوة الأسبوعية</p><h1 class="p-title" dir="auto">سجل التدريب</h1><p class="p-meta" dir="auto">الحصة 02 · الأرجل</p></header>
+<div class="p-body"><div class="fields"><span>الاسم</span><span>التاريخ</span><span>الأسبوع</span></div><table class="log" style="--rowh:18"><thead><tr><th scope="col" class="lx">التمرين · المجموعة</th><th scope="col">1</th><th scope="col">2</th><th scope="col">3</th><th scope="col">4</th></tr></thead><tbody><tr><th scope="row" class="lx" dir="auto">سكوات خلفي<small><bdi dir="ltr">4 × 5 @ 92.5 kg</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td></tr><tr><th scope="row" class="lx" dir="auto">مشي اللانج<small><bdi dir="ltr">3 × 10 @ 15 kg</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb off"><i></i><i></i></td></tr><tr><th scope="row" class="lx" dir="auto">رفع الساق<small><bdi dir="ltr">3 × 15 @ 40 kg</bdi></small></th><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb"><i>عدّات</i><i>kg</i></td><td class="sb off"><i></i><i></i></td></tr></tbody></table></div>
+<footer class="p-foot"><span dir="auto">استشر مختصا قبل بدء أي برنامج جديد.</span><span dir="auto">الحصة 02</span></footer>
+</article>
+<article class="page k-chart theme-studio" style="--w:148mm;--h:210mm;--k:1.0000">
+<header class="p-head"><p class="p-kicker" dir="auto">خطة القوة الأسبوعية</p><h1 class="p-title" dir="auto">مخطط التقدم</h1><p class="p-meta" dir="auto">المخطط: 4 weeks</p></header>
+<div class="p-body"><div class="charts"><figure class="pc"><figcaption dir="auto">ضغط البنش<span>kg · الأسبوع</span></figcaption><svg viewBox="0 0 200 122" dir="ltr" role="img" aria-label="ضغط البنش"><line class="ax" x1="24" y1="112.0" x2="196" y2="112.0"/><line class="g" x1="24" y1="94.3" x2="196" y2="94.3"/><line class="g" x1="24" y1="76.7" x2="196" y2="76.7"/><line class="g" x1="24" y1="59.0" x2="196" y2="59.0"/><line class="g" x1="24" y1="41.3" x2="196" y2="41.3"/><line class="g" x1="24" y1="23.7" x2="196" y2="23.7"/><line class="g" x1="24" y1="6.0" x2="196" y2="6.0"/><line class="ax" x1="24.0" y1="6" x2="24.0" y2="112"/><line class="g" x1="67.0" y1="6" x2="67.0" y2="112"/><line class="g" x1="110.0" y1="6" x2="110.0" y2="112"/><line class="g" x1="153.0" y1="6" x2="153.0" y2="112"/><line class="g" x1="196.0" y1="6" x2="196.0" y2="112"/><polyline class="pl" points="45.5,94.3 88.5,76.7 131.5,59.0 174.5,41.3"/><circle class="dt" cx="45.5" cy="94.3" r="2"/><circle class="dt" cx="88.5" cy="76.7" r="2"/><circle class="dt" cx="131.5" cy="59.0" r="2"/><circle class="dt" cx="174.5" cy="41.3" r="2"/><text x="21" y="113.8" text-anchor="end">57.5</text><text x="21" y="96.1" text-anchor="end">60</text><text x="21" y="78.5" text-anchor="end">62.5</text><text x="21" y="60.8" text-anchor="end">65</text><text x="21" y="43.1" text-anchor="end">67.5</text><text x="21" y="25.5" text-anchor="end">70</text><text x="21" y="7.8" text-anchor="end">72.5</text><text x="45.5" y="119" text-anchor="middle">1</text><text x="88.5" y="119" text-anchor="middle">2</text><text x="131.5" y="119" text-anchor="middle">3</text><text x="174.5" y="119" text-anchor="middle">4</text></svg></figure><figure class="pc"><figcaption dir="auto">ضغط الكتف<span>kg · الأسبوع</span></figcaption><svg viewBox="0 0 200 122" dir="ltr" role="img" aria-label="ضغط الكتف"><line class="ax" x1="24" y1="112.0" x2="196" y2="112.0"/><line class="g" x1="24" y1="94.3" x2="196" y2="94.3"/><line class="g" x1="24" y1="76.7" x2="196" y2="76.7"/><line class="g" x1="24" y1="59.0" x2="196" y2="59.0"/><line class="g" x1="24" y1="41.3" x2="196" y2="41.3"/><line class="g" x1="24" y1="23.7" x2="196" y2="23.7"/><line class="g" x1="24" y1="6.0" x2="196" y2="6.0"/><line class="ax" x1="24.0" y1="6" x2="24.0" y2="112"/><line class="g" x1="67.0" y1="6" x2="67.0" y2="112"/><line class="g" x1="110.0" y1="6" x2="110.0" y2="112"/><line class="g" x1="153.0" y1="6" x2="153.0" y2="112"/><line class="g" x1="196.0" y1="6" x2="196.0" y2="112"/><polyline class="pl" points="45.5,94.3 88.5,76.7 131.5,59.0 174.5,41.3"/><circle class="dt" cx="45.5" cy="94.3" r="2"/><circle class="dt" cx="88.5" cy="76.7" r="2"/><circle class="dt" cx="131.5" cy="59.0" r="2"/><circle class="dt" cx="174.5" cy="41.3" r="2"/><text x="21" y="113.8" text-anchor="end">32.5</text><text x="21" y="96.1" text-anchor="end">35</text><text x="21" y="78.5" text-anchor="end">37.5</text><text x="21" y="60.8" text-anchor="end">40</text><text x="21" y="43.1" text-anchor="end">42.5</text><text x="21" y="25.5" text-anchor="end">45</text><text x="21" y="7.8" text-anchor="end">47.5</text><text x="45.5" y="119" text-anchor="middle">1</text><text x="88.5" y="119" text-anchor="middle">2</text><text x="131.5" y="119" text-anchor="middle">3</text><text x="174.5" y="119" text-anchor="middle">4</text></svg></figure><figure class="pc"><figcaption dir="auto">سكوات خلفي<span>kg · الأسبوع</span></figcaption><svg viewBox="0 0 200 122" dir="ltr" role="img" aria-label="سكوات خلفي"><line class="ax" x1="24" y1="112.0" x2="196" y2="112.0"/><line class="g" x1="24" y1="94.3" x2="196" y2="94.3"/><line class="g" x1="24" y1="76.7" x2="196" y2="76.7"/><line class="g" x1="24" y1="59.0" x2="196" y2="59.0"/><line class="g" x1="24" y1="41.3" x2="196" y2="41.3"/><line class="g" x1="24" y1="23.7" x2="196" y2="23.7"/><line class="g" x1="24" y1="6.0" x2="196" y2="6.0"/><line class="ax" x1="24.0" y1="6" x2="24.0" y2="112"/><line class="g" x1="67.0" y1="6" x2="67.0" y2="112"/><line class="g" x1="110.0" y1="6" x2="110.0" y2="112"/><line class="g" x1="153.0" y1="6" x2="153.0" y2="112"/><line class="g" x1="196.0" y1="6" x2="196.0" y2="112"/><polyline class="pl" points="45.5,94.3 88.5,76.7 131.5,59.0 174.5,41.3"/><circle class="dt" cx="45.5" cy="94.3" r="2"/><circle class="dt" cx="88.5" cy="76.7" r="2"/><circle class="dt" cx="131.5" cy="59.0" r="2"/><circle class="dt" cx="174.5" cy="41.3" r="2"/><text x="21" y="113.8" text-anchor="end">90</text><text x="21" y="96.1" text-anchor="end">92.5</text><text x="21" y="78.5" text-anchor="end">95</text><text x="21" y="60.8" text-anchor="end">97.5</text><text x="21" y="43.1" text-anchor="end">100</text><text x="21" y="25.5" text-anchor="end">102.5</text><text x="21" y="7.8" text-anchor="end">105</text><text x="45.5" y="119" text-anchor="middle">1</text><text x="88.5" y="119" text-anchor="middle">2</text><text x="131.5" y="119" text-anchor="middle">3</text><text x="174.5" y="119" text-anchor="middle">4</text></svg></figure><figure class="pc"><figcaption dir="auto">مشي اللانج<span>kg · الأسبوع</span></figcaption><svg viewBox="0 0 200 122" dir="ltr" role="img" aria-label="مشي اللانج"><line class="ax" x1="24" y1="112.0" x2="196" y2="112.0"/><line class="g" x1="24" y1="94.3" x2="196" y2="94.3"/><line class="g" x1="24" y1="76.7" x2="196" y2="76.7"/><line class="g" x1="24" y1="59.0" x2="196" y2="59.0"/><line class="g" x1="24" y1="41.3" x2="196" y2="41.3"/><line class="g" x1="24" y1="23.7" x2="196" y2="23.7"/><line class="g" x1="24" y1="6.0" x2="196" y2="6.0"/><line class="ax" x1="24.0" y1="6" x2="24.0" y2="112"/><line class="g" x1="67.0" y1="6" x2="67.0" y2="112"/><line class="g" x1="110.0" y1="6" x2="110.0" y2="112"/><line class="g" x1="153.0" y1="6" x2="153.0" y2="112"/><line class="g" x1="196.0" y1="6" x2="196.0" y2="112"/><polyline class="pl" points="45.5,94.3 88.5,76.7 131.5,59.0 174.5,41.3"/><circle class="dt" cx="45.5" cy="94.3" r="2"/><circle class="dt" cx="88.5" cy="76.7" r="2"/><circle class="dt" cx="131.5" cy="59.0" r="2"/><circle class="dt" cx="174.5" cy="41.3" r="2"/><text x="21" y="113.8" text-anchor="end">12.5</text><text x="21" y="96.1" text-anchor="end">15</text><text x="21" y="78.5" text-anchor="end">17.5</text><text x="21" y="60.8" text-anchor="end">20</text><text x="21" y="43.1" text-anchor="end">22.5</text><text x="21" y="25.5" text-anchor="end">25</text><text x="21" y="7.8" text-anchor="end">27.5</text><text x="45.5" y="119" text-anchor="middle">1</text><text x="88.5" y="119" text-anchor="middle">2</text><text x="131.5" y="119" text-anchor="middle">3</text><text x="174.5" y="119" text-anchor="middle">4</text></svg></figure><figure class="pc"><figcaption dir="auto">رفع الساق<span>kg · الأسبوع</span></figcaption><svg viewBox="0 0 200 122" dir="ltr" role="img" aria-label="رفع الساق"><line class="ax" x1="24" y1="112.0" x2="196" y2="112.0"/><line class="g" x1="24" y1="94.3" x2="196" y2="94.3"/><line class="g" x1="24" y1="76.7" x2="196" y2="76.7"/><line class="g" x1="24" y1="59.0" x2="196" y2="59.0"/><line class="g" x1="24" y1="41.3" x2="196" y2="41.3"/><line class="g" x1="24" y1="23.7" x2="196" y2="23.7"/><line class="g" x1="24" y1="6.0" x2="196" y2="6.0"/><line class="ax" x1="24.0" y1="6" x2="24.0" y2="112"/><line class="g" x1="67.0" y1="6" x2="67.0" y2="112"/><line class="g" x1="110.0" y1="6" x2="110.0" y2="112"/><line class="g" x1="153.0" y1="6" x2="153.0" y2="112"/><line class="g" x1="196.0" y1="6" x2="196.0" y2="112"/><polyline class="pl" points="45.5,94.3 88.5,76.7 131.5,59.0 174.5,41.3"/><circle class="dt" cx="45.5" cy="94.3" r="2"/><circle class="dt" cx="88.5" cy="76.7" r="2"/><circle class="dt" cx="131.5" cy="59.0" r="2"/><circle class="dt" cx="174.5" cy="41.3" r="2"/><text x="21" y="113.8" text-anchor="end">37.5</text><text x="21" y="96.1" text-anchor="end">40</text><text x="21" y="78.5" text-anchor="end">42.5</text><text x="21" y="60.8" text-anchor="end">45</text><text x="21" y="43.1" text-anchor="end">47.5</text><text x="21" y="25.5" text-anchor="end">50</text><text x="21" y="7.8" text-anchor="end">52.5</text><text x="45.5" y="119" text-anchor="middle">1</text><text x="88.5" y="119" text-anchor="middle">2</text><text x="131.5" y="119" text-anchor="middle">3</text><text x="174.5" y="119" text-anchor="middle">4</text></svg></figure></div></div>
+<footer class="p-foot"><span dir="auto">استشر مختصا قبل بدء أي برنامج جديد.</span><span dir="auto">مخطط التقدم</span></footer>
+</article>
+<script>(function(){function fit(){var bad=0;document.querySelectorAll('.page').forEach(function(c){var b=c.querySelector('.p-body');var s=1;c.style.setProperty('--scale','1');while(b&&b.scrollHeight>b.clientHeight+1&&s>0.56){s=Math.round((s-0.03)*100)/100;c.style.setProperty('--scale',String(s));}c.setAttribute('data-scale',String(s));if(b&&b.scrollHeight>b.clientHeight+1)bad++;});document.documentElement.setAttribute('data-fit',bad?'overflow':'ok');}
+fit();if(document.fonts&&document.fonts.ready)document.fonts.ready.then(fit);addEventListener('load',fit);addEventListener('beforeprint',fit);})();</script>
+</body>
+</html>

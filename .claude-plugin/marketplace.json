@@ -1,0 +1,19 @@
+{
+  "$schema": "https://json.schemastore.org/claude-code-marketplace-manifest.json",
+  "name": "workout-md",
+  "owner": {
+    "name": "Timur Isachenko",
+    "url": "https://github.com/isatimur"
+  },
+  "description": "Give your agent your training plan, get workout cards and a log to print. Install via /plugin marketplace add isatimur/workout-md or npx skills add isatimur/workout-md.",
+  "plugins": [
+    {
+      "name": "workout-md",
+      "source": "./",
+      "description": "workout-md skill: training plan → JSON → validate → theme previews → plan sheet, session cards, log sheets and a progress chart in one print-ready HTML file.",
+      "homepage": "https://isatimur.github.io/workout-md/",
+      "license": "MIT",
+      "keywords": ["print", "html", "pdf", "agent-skill"]
+    }
+  ]
+}

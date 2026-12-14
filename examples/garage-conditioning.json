@@ -1,0 +1,36 @@
+{
+  "$schema": "https://raw.githubusercontent.com/isatimur/workout-md/main/schema/workout-md.schema.json",
+  "title": "Garage Conditioning",
+  "kicker": "Kettlebell and rope · Block two",
+  "units": "kg",
+  "plateStep": 4,
+  "weeks": 5,
+  "maxes": { "swing": 32, "goblet": 28 },
+  "progression": { "text": "Week by week the bells climb in 4 kg jumps. Keep the rest short.", "weeklyPercent": 5 },
+  "days": [
+    {
+      "name": "Swing day",
+      "focus": "Hips and grip",
+      "exercises": [
+        { "name": "Kettlebell swing", "sets": 6, "reps": 15, "load": "50%", "max": "swing", "rest": 45 },
+        { "name": "Goblet squat", "sets": 4, "reps": 10, "load": "60%", "max": "goblet", "rest": 60 },
+        { "name": "Battle rope wave", "sets": 5, "time": 30, "rest": 30 },
+        { "name": "Farmer carry", "sets": 4, "time": 40, "load": 24, "rest": 60, "notes": "A bell in each hand" }
+      ]
+    },
+    {
+      "name": "Press day",
+      "focus": "Shoulders and core",
+      "exercises": [
+        { "name": "Single-arm press", "sets": 4, "reps": 8, "load": "40%", "max": "swing", "rest": 60, "notes": "Reps per arm" },
+        { "name": "Turkish get-up", "sets": 3, "reps": 3, "load": 12, "rest": 90 },
+        { "name": "Kettlebell clean", "sets": 4, "reps": 6, "load": "50%", "max": "swing", "rest": 60 },
+        { "name": "Hanging knee raise", "sets": 3, "reps": 12, "rest": 45 }
+      ]
+    }
+  ],
+  "footer": "Garage rules: clear the floor, check the handle, breathe.",
+  "theme": "studio",
+  "paper": "a4",
+  "lang": "en"
+}

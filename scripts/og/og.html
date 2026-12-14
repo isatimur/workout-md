@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Workout social preview</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,500;0,600;1,700;1,800;1,900&amp;display=swap">
+<style>
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 640px; overflow: hidden; }
+  body { background: radial-gradient(ellipse 50% 70% at 78% 55%, rgba(255,255,255,.09), transparent 70%), #0b0b0b; color: #fff; font-family: "Barlow Condensed", "Arial Narrow", Impact, sans-serif; position: relative; }
+  .copy { position: absolute; left: 76px; top: 0; bottom: 0; width: 640px; display: flex; flex-direction: column; justify-content: center; }
+  h1 { font-style: italic; font-weight: 900; text-transform: uppercase; font-size: 158px; line-height: .82; letter-spacing: .004em; }
+  .sub { font-style: italic; font-weight: 700; font-size: 42px; line-height: 1.08; margin-top: 30px; }
+  .slash { display: block; width: 250px; height: 14px; margin-top: 24px; background: #c6ff00; transform: skewX(-24deg) rotate(-1.2deg); border-radius: 40% 5% 40% 5%; }
+  .tag { font-style: italic; font-weight: 500; font-size: 38px; margin-top: 18px; color: #c6ff00; }
+  .name { position: absolute; left: 76px; top: 44px; font-weight: 600; font-size: 24px; letter-spacing: .16em; text-transform: uppercase; color: #a8a8a0; }
+  .bench { position: absolute; left: 700px; right: -120px; top: 190px; bottom: -60px; border-radius: 40px; transform: rotate(-7deg) skewX(-8deg); background: linear-gradient(165deg, #242422, #141413 55%, #0a0a09); box-shadow: inset 0 2px 0 rgba(255,255,255,.12), 0 40px 60px rgba(0,0,0,.7); }
+  .page { position: absolute; width: 290px; box-shadow: 0 2px 3px rgba(0,0,0,.4), 0 26px 40px rgba(0,0,0,.65); }
+  .log { right: 56px; top: 40px; transform: rotate(7deg); }
+  .card { right: 250px; top: 130px; transform: rotate(-9deg); }
+  .copy { width: 600px; }
+  .bar { position: absolute; left: 0; right: 0; bottom: 0; height: 14px; background: #c6ff00; }
+</style>
+</head>
+<body>
+  <div class="name">workout-md</div>
+  <div class="copy">
+    <h1>Workout</h1>
+    <p class="sub">Open-source agent skill<br>Zero-dependency CLI</p>
+    <span class="slash"></span>
+    <p class="tag">Train with intent.</p>
+  </div>
+  <div class="bench"></div>
+  <img class="page log" src="../../site/shots/iron-log.jpg" alt="">
+  <img class="page card" src="../../site/shots/iron-card.jpg" alt="">
+  <div class="bar"></div>
+</body>
+</html>
